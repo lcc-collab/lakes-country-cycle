@@ -1,0 +1,195 @@
+:root {
+  --bg: #0e141b;
+  --surface: #16202a;
+  --accent: #38bdf8;
+  --accent-hover: #0ea5e9;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --border: #1e293b;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.15rem 8%;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(14, 20, 27, 0.92);
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  font-size: 1.05rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.logo span { color: var(--accent); }
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+nav a:hover, nav a.active { color: var(--text); }
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.hero, .page-hero {
+  text-align: center;
+  margin: 0 auto;
+}
+.hero { padding: 5.5rem 8% 4rem; max-width: 820px; }
+.page-hero { padding: 4.5rem 8% 2.5rem; max-width: 780px; }
+
+.badge {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.15);
+  color: var(--accent);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1.15rem;
+}
+
+h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.15; margin-bottom: 1.1rem; }
+h2 { font-size: 1.9rem; margin-bottom: 0.9rem; }
+.lead { color: var(--muted); font-size: 1.1rem; max-width: 720px; }
+.hero p { color: var(--muted); font-size: 1.12rem; }
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #082f49;
+  font-weight: 700;
+  padding: 0.9rem 1.85rem;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.98rem;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+section { padding: 4rem 8%; max-width: 1080px; margin: 0 auto; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.card {
+  background: var(--surface);
+  padding: 1.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.card h3 { color: var(--accent); font-size: 1.2rem; }
+.card .role { color: var(--text); font-size: 0.9rem; font-weight: 600; }
+.card p { color: var(--muted); font-size: 0.95rem; }
+
+.meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.4rem;
+}
+.tag {
+  font-size: 0.78rem;
+  color: var(--muted);
+  background: rgba(148, 163, 184, 0.12);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.cta-box {
+  background: var(--surface);
+  padding: 2.75rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid var(--border);
+  max-width: 680px;
+  margin: 0 auto;
+}
+.cta-box p { color: var(--muted); margin: 0.75rem auto 1.65rem; max-width: 520px; }
+
+.notice {
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  color: var(--muted);
+  margin-top: 1.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2.5rem 8%;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border);
+  margin-top: 3rem;
+}
+footer .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.85rem;
+}
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--text); }
+
+@media (max-width: 760px) {
+  .nav-toggle { display: inline-block; }
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9rem;
+    padding: 1.25rem 8%;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.open { display: flex; }
+}
