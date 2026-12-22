@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instructor Core | Lakes Country Cycle</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="/">LAKES COUNTRY <span>CYCLE</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/instructors/" class="active">Instructors</a>
+      <a href="/about/">About</a>
+      <a href="/founders/">Founders</a>
+      <a href="https://tally.so/r/peDKBE" target="_blank" rel="noopener noreferrer">Join Waitlist</a>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <div class="badge">INSTRUCTOR CORE</div>
+    <h1>Coaches Who Set the Pace</h1>
+    <p class="lead" style="margin:0 auto;">
+      High-energy cues, playlists built for climbs and sprints, and hands-on bike setup before class starts.
+    </p>
+  </div>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h3>Instructor Name</h3>
+        <div class="role">Lead Cycling Coach</div>
+        <p>Short bio covering coaching style, favorite ride length, and what riders can expect in the dark room.</p>
+        <div class="meta-tags">
+          <span class="tag">Rhythm Ride</span>
+          <span class="tag">EDM &amp; Pop</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Instructor Name</h3>
+        <div class="role">Endurance &amp; Strength</div>
+        <p>Short bio covering interval focus, form cues, and how they help first-timers feel at home.</p>
+        <div class="meta-tags">
+          <span class="tag">Intervals</span>
+          <span class="tag">Rock &amp; Hip-Hop</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Join the Core</h3>
+        <div class="role">Now Connecting With Local Coaches</div>
+        <p>Certified in cycling, Pilates, barre, or strength in the Detroit Lakes area? Join the waitlist or reach out via our socials.</p>
+        <div class="meta-tags">
+          <span class="tag">Detroit Lakes, MN</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/instructors/">Instructors</a>
+      <a href="/about/">About</a>
+      <a href="/founders/">Founders</a>
+    </div>
+    <p>&copy; 2026 Lakes Country Cycle LLC. All rights reserved. &bull; Detroit Lakes, Minnesota</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    toggle?.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>

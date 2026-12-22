@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Lakes Country Cycle</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="/">LAKES COUNTRY <span>CYCLE</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/instructors/">Instructors</a>
+      <a href="/about/" class="active">About</a>
+      <a href="/founders/">Founders</a>
+      <a href="https://tally.so/r/peDKBE" target="_blank" rel="noopener noreferrer">Join Waitlist</a>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <div class="badge">OUR STORY</div>
+    <h1>Built for the Lakes Area</h1>
+    <p class="lead" style="margin:0 auto;">
+      A new kind of indoor fitness studio is coming to Detroit Lakes—created to bring neighbors together through rewarding, music-driven movement.
+    </p>
+  </div>
+
+  <section>
+    <h2>Our Story</h2>
+    <p class="lead">
+      Being lifetime locals themselves, Alex and Amaya built Lakes Country Cycle with one goal in mind: bring energetic, high-quality spin classes to their hometown. They share a unique passion for fitness, health, wellness, and community. They wish to create a space where individual fitness goals are met and relationships are built. Whether you are a newcomer or a seasoned athlete, Alex and Amaya pledge to greet you with open arms and meet you wherever you're at in your fitness journey!
+    </p>
+  </section>
+
+  <section>
+    <h2>Our Vision</h2>
+    <p class="lead">
+      To redefine boutique fitness across the Lakes Area as a place where electric workouts and real human connection come together, giving locals and lakegoers a studio they're proud to call their own.
+    </p>
+  </section>
+
+  <section>
+    <h2>More Than a Workout</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Cycling</h3>
+        <p>Up-beat, 30+ minute rides designed for endurance, clarity, and a strong start to the day.</p>
+      </div>
+      <div class="card">
+        <h3>Pilates &amp; Barre</h3>
+        <p>Low-impact formats focused on control, mobility, balance, and whole-body strength.</p>
+      </div>
+      <div class="card">
+        <h3>Strength</h3>
+        <p>Supportive strength sessions that complement your ride and help you feel confident beyond the studio.</p>
+      </div>
+    </div>
+    <div class="notice">
+      Public class schedules and the permanent studio address will be posted as the pre-launch buildout progresses. Watch our socials or join the founding member waitlist for updates.
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/instructors/">Instructors</a>
+      <a href="/about/">About</a>
+      <a href="/founders/">Founders</a>
+    </div>
+    <p>&copy; 2026 Lakes Country Cycle LLC. All rights reserved. &bull; Detroit Lakes, Minnesota</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    toggle?.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Founders | Lakes Country Cycle</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="/">LAKES COUNTRY <span>CYCLE</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/instructors/">Instructors</a>
+      <a href="/about/">About</a>
+      <a href="/founders/" class="active">Founders</a>
+      <a href="https://tally.so/r/peDKBE" target="_blank" rel="noopener noreferrer">Join Waitlist</a>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <div class="badge">MEET THE FOUNDERS</div>
+    <h1>Alexander &amp; Amaya Nauertz</h1>
+    <p class="lead" style="margin:0 auto;">
+      Local roots, shared purpose, and a vision for a more connected fitness community in Detroit Lakes.
+    </p>
+  </div>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h3>Alexander Nauertz</h3>
+        <div class="role">Co-Founder</div>
+        <p>A lifetime local, Alexander brings a community-first mindset and deep roots in Detroit Lakes, helping shape the vision and member experience at Lakes Country Cycle.</p>
+        <div class="meta-tags">
+          <span class="tag">Detroit Lakes</span>
+          <span class="tag">Co-Founder</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Amaya Nauertz</h3>
+        <div class="role">Co-Founder</div>
+        <p>A lifetime local, Amaya brings Detroit Lakes perspective and enthusiasm for inclusive, energizing movement, with a focus on making every rider feel welcome from day one.</p>
+        <div class="meta-tags">
+          <span class="tag">Detroit Lakes</span>
+          <span class="tag">Co-Founder</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta-box">
+      <h2>Join the Founding Member List</h2>
+      <p>Be first to hear about founding membership deals, free launch-week rides, and the opening of our Detroit Lakes studio.</p>
+      <a href="https://tally.so/r/peDKBE" target="_blank" rel="noopener noreferrer" class="btn">Open Waitlist Form &rarr;</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/instructors/">Instructors</a>
+      <a href="/about/">About</a>
+      <a href="/founders/">Founders</a>
+    </div>
+    <p>&copy; 2026 Lakes Country Cycle LLC. All rights reserved. &bull; Detroit Lakes, Minnesota</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    toggle?.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>
