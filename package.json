@@ -3,5 +3,10 @@
   "private": true,
   "scripts": {
     "build": "node build.js"
+    cd /root/lakes-country-cycle
+git switch main
+git pull origin main
+npm run build
+npx wrangler deploy
   }
 }
