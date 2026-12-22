@@ -138,6 +138,14 @@ section { padding: 4rem 8%; max-width: 1080px; margin: 0 auto; }
   border-radius: 999px;
 }
 
+.founder-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 0.75rem;
+}
+
 .cta-box {
   background: var(--surface);
   padding: 2.75rem 2rem;
