@@ -1,0 +1,7 @@
+{
+  "name": "lakes-country-cycle",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
+}
