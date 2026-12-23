@@ -26,7 +26,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 1.25rem 8%;
+      height: 68px;
+      padding: 0 8%;
       border-bottom: 1px solid #1e293b;
       position: sticky;
       top: 0;
@@ -34,8 +35,16 @@
       background: rgba(14, 20, 27, 0.92);
       backdrop-filter: blur(8px);
     }
-    .logo { display: block; flex: 0 0 auto; }
-    .header-logo { display: block; width: 112px; height: auto; mix-blend-mode: lighten; }
+    .logo { position: relative; display: block; flex: 0 0 auto; width: 68px; height: 68px; }
+    .header-logo {
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 150px;
+      height: auto;
+      mix-blend-mode: lighten;
+    }
     nav a {
       color: var(--muted);
       text-decoration: none;
@@ -43,6 +52,10 @@
       font-size: 0.95rem;
     }
     nav a:hover { color: var(--text); }
+    @media (max-width: 760px) {
+      .logo { width: 50px; height: 50px; }
+      .header-logo { width: 104px; }
+    }
     .hero {
       text-align: center;
       padding: 6rem 8% 4.5rem;
