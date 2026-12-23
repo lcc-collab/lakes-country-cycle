@@ -40,7 +40,7 @@ header {
 }
 .header-logo {
   display: block;
-  width: 68px;
+  width: 112px;
   height: auto;
   mix-blend-mode: lighten;
 }
@@ -77,11 +77,12 @@ nav a:hover, nav a.active { color: var(--text); }
 .page-hero { padding: 4.5rem 8% 2.5rem; max-width: 780px; }
 .hero-brand {
   color: var(--brand-orange);
-  font-size: 1.05rem;
+  font-size: 1.575rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   margin-bottom: 0.75rem;
 }
+.hero-brand span { color: var(--brand-blue); }
 
 .badge {
   display: inline-block;
@@ -197,7 +198,7 @@ footer a { color: var(--muted); text-decoration: none; }
 footer a:hover { color: var(--text); }
 
 @media (max-width: 760px) {
-  .header-logo { width: 50px; }
+  .header-logo { width: 84px; }
   .nav-toggle { display: inline-block; }
   nav {
     display: none;
