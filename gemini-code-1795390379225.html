@@ -34,8 +34,8 @@
       background: rgba(14, 20, 27, 0.92);
       backdrop-filter: blur(8px);
     }
-    .logo { color: #f79332; font-weight: 800; letter-spacing: 0.08em; font-size: 1.1rem; }
-    .logo span { color: #28b3ca; }
+    .logo { display: block; flex: 0 0 auto; }
+    .header-logo { display: block; width: 68px; height: auto; mix-blend-mode: lighten; }
     nav a {
       color: var(--muted);
       text-decoration: none;
@@ -121,7 +121,9 @@
 <body>
 
   <header>
-    <div class="logo">LAKES COUNTRY <span>CYCLE +FITNESS</span></div>
+    <a class="logo" href="/" aria-label="Lakes Country Cycle + Fitness home">
+      <img class="header-logo" src="/assets/logo.jpg" alt="" />
+    </a>
     <nav>
       <a href="https://tally.so/r/peDKBE" target="_blank" rel="noopener noreferrer">Join Waitlist</a>
     </nav>
