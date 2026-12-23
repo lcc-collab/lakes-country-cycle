@@ -24,9 +24,9 @@
     }
     header {
       display: flex;
-      justify-content: flex-end;
+      justify-content: space-between;
       align-items: center;
-      padding: 1.25rem 8%;
+      padding: 0.5rem 8%;
       border-bottom: 1px solid #1e293b;
       position: sticky;
       top: 0;
@@ -34,10 +34,22 @@
       background: rgba(14, 20, 27, 0.92);
       backdrop-filter: blur(8px);
     }
+    .site-logo {
+      display: block;
+      flex: 0 0 auto;
+    }
+    .site-logo img {
+      display: block;
+      height: 48px;
+      width: auto;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+    }
     nav a {
       color: var(--muted);
       text-decoration: none;
-      margin-left: 1.5rem;
       font-size: 0.95rem;
     }
     nav a:hover { color: var(--text); }
@@ -119,6 +131,7 @@
 <body>
 
   <header>
+    <a class="site-logo" href="/" aria-label="Lakes Country Cycle home"><img src="/assets/logo%20(2).jpg" alt="Lakes Country Cycle" /></a>
     <nav>
       <a href="https://tally.so/r/peDKBE" target="_blank" rel="noopener noreferrer">Join Waitlist</a>
     </nav>

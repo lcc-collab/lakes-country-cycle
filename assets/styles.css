@@ -22,15 +22,25 @@ body {
 
 header {
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
-  padding: 1.15rem 8%;
+  padding: 0.4rem 8%;
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 100;
   background: rgba(14, 20, 27, 0.92);
   backdrop-filter: blur(8px);
+}
+
+.site-logo {
+  display: block;
+  flex: 0 0 auto;
+}
+.site-logo img {
+  display: block;
+  height: 48px;
+  width: auto;
 }
 
 nav {
