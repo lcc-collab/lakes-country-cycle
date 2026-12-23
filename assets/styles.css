@@ -24,7 +24,8 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.4rem 8%;
+  height: 60.8px;
+  padding: 0 8%;
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
@@ -36,10 +37,16 @@ header {
 .site-logo {
   display: block;
   flex: 0 0 auto;
+  position: relative;
+  height: 100%;
 }
 .site-logo img {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
   display: block;
-  height: 48px;
+  height: 96px;
   width: auto;
 }
 
