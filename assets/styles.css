@@ -72,6 +72,13 @@ nav a:hover, nav a.active { color: var(--text); }
 }
 .hero { padding: 5.5rem 8% 4rem; max-width: 820px; }
 .page-hero { padding: 4.5rem 8% 2.5rem; max-width: 780px; }
+.hero-logo {
+  display: block;
+  width: clamp(180px, 48vw, 280px);
+  height: auto;
+  margin: 0 auto 1.5rem;
+  mix-blend-mode: lighten;
+}
 
 .badge {
   display: inline-block;
