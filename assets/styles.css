@@ -3,6 +3,8 @@
   --surface: #16202a;
   --accent: #38bdf8;
   --accent-hover: #0ea5e9;
+  --brand-orange: #f79332;
+  --brand-blue: #28b3ca;
   --text: #f8fafc;
   --muted: #94a3b8;
   --border: #1e293b;
@@ -35,10 +37,10 @@ header {
   font-weight: 800;
   letter-spacing: 0.08em;
   font-size: 1.05rem;
-  color: var(--text);
+  color: var(--brand-orange);
   text-decoration: none;
 }
-.logo span { color: var(--accent); }
+.logo span { color: var(--brand-blue); }
 
 nav {
   display: flex;
