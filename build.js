@@ -7,6 +7,7 @@ const sourceFiles = [
   "instructors",
   "about",
   "founders",
+  "contact",
 ];
 const outputDirectory = path.join(__dirname, "dist");
 
