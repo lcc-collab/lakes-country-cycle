@@ -8,6 +8,9 @@ const sourceFiles = [
   "about",
   "founders",
   "contact",
+  "favicon.ico",
+  "favicon.svg",
+  "apple-touch-icon.png",
 ];
 const outputDirectory = path.join(__dirname, "dist");
 
