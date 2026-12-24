@@ -11,6 +11,7 @@ const sourceFiles = [
   "favicon.ico",
   "favicon.svg",
   "apple-touch-icon.png",
+  "sitemap.xml",
 ];
 const outputDirectory = path.join(__dirname, "dist");
 
